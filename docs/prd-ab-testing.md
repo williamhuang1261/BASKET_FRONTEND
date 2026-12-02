@@ -65,8 +65,7 @@ solver into the main basket page.
 
 ## Prioritization
 
-This is the smallest change that gives the "experimentation / A/B testing"
-gap a real, inspectable artifact, and it doubles as the project's first UI
-wiring of `solveBasket`'s output — a long-standing extension idea in the
-project's own registry entry, done narrowly rather than as a full basket-page
-rebuild.
+This is the smallest change that answers how a savings number should be
+framed before the larger checkout wiring commits to one, and it doubles as the
+project's first UI wiring of `solveBasket`'s output — a long-standing
+follow-up, done narrowly rather than as a full basket-page rebuild.

@@ -51,7 +51,6 @@ extension, not part of this change.
 
 ## Prioritization
 
-This is the only extension idea already flagged in the project's own registry
-entry as directly addressing an honestly-documented gap (`mprojects.md`,
-"a travel-cost or distance term in the objective") — it closes a limitation the
+This directly addresses an honestly-documented gap, the missing travel-cost
+or distance term in the objective — it closes a limitation the
 README already admits to, rather than adding a new one.

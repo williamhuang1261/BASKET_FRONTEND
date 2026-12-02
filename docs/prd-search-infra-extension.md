@@ -52,8 +52,7 @@ Not a shared Haversine implementation: the Spark job's distance calculation
 is a small, separate reimplementation in Python, because a batch job in a
 different runtime does not share code across that language boundary with
 the frontend's TypeScript `Geo` module — the same trade-off already made
-for `onchain`-style second-language components elsewhere in this
-candidate's portfolio.
+whenever a component lives in a second language.
 
 ## Success metrics
 
@@ -67,7 +66,13 @@ candidate's portfolio.
 
 ## Prioritization
 
-This is the smallest set of additions that gives the OpenSearch/SQS/Spark
-gap (flagged by a portfolio-fit check against the candidate's public repos)
-a real, inspectable artifact in the project a recruiter is already pointed
-at, rather than a fourth unrelated repo.
+The three pieces are ordered by how directly they decouple the current
+design. The OpenSearch backend comes first because the other two depend on
+it: the SQS worker exists to keep its index current, and its benchmark is
+the only way to measure what a second engine costs or gains. SQS comes
+second because an inline index write is the one place a search change could
+slow or fail a catalog write. The Spark job comes last because it touches no
+request path at all and only moves work that already succeeds per request
+into a batch. Each is kept to the smallest change that can be verified end
+to end locally, inside this existing project rather than as a separate
+service, so it reuses the real catalog, embeddings and tests already here.

@@ -27,8 +27,8 @@ model, acceptable at store-to-store scale but stated rather than hidden.
 
 ## Why now
 
-Both the flat-cost PRD and the registry name "a real distance/travel-time
-model behind `visitCostPerStore`" as the natural next step. Straight-line
+The flat-cost PRD names "a real distance/travel-time model behind
+`visitCostPerStore`" as the natural next step. Straight-line
 distance is the smallest honest move toward that: real geographic input, real
 computation, still explicitly not a real route.
 
@@ -43,6 +43,7 @@ computation, still explicitly not a real route.
 
 ## Prioritization
 
-The only extension idea in the registry that speaks directly to this
-posting's geospatial gap. It extends an already-shipped, already-documented
-limitation rather than adding a new one.
+This is the most direct fix for the flat-cost model's largest stated
+weakness, that it cannot tell a store next door from one across town. It
+extends an already-shipped, already-documented limitation rather than adding
+a new one.
