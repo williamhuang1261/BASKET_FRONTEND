@@ -253,7 +253,10 @@ npm run bench:optimizer   # reproduces the table above
 npm run dev
 ```
 
-The tests and the benchmark are self-contained. The dev server needs the
+The tests and the benchmark are self-contained. Address autocomplete needs a
+Google Maps JavaScript API key: copy `.env.example` to `.env` and set
+`VITE_GOOGLE_MAPS_API_KEY` (Vite substitutes it into `index.html`). The dev
+server also needs the
 [backend](https://github.com/williamhuang1261/BASKET_BACKEND) for search and
 authentication to do anything.
 

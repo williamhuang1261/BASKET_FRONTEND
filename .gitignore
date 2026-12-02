@@ -25,3 +25,4 @@ config
 *.njsproj
 *.sln
 *.sw?
+!.env.example
